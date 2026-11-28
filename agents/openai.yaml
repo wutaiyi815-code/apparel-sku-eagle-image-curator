@@ -1,0 +1,13 @@
+interface:
+  display_name: "SKU Eagle Image Curator"
+  short_description: "Curate SKU images from request data and Eagle"
+  default_prompt: "Use $apparel-sku-eagle-image-curator to organize SKU folders from request data and Eagle images with controlled shortage fallback."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "eagle_mcp"
+      description: "Eagle library tag search and item metadata"
+
+policy:
+  allow_implicit_invocation: true
